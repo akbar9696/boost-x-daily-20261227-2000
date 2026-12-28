@@ -19,6 +19,7 @@ if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) {
 }
 const posts = (parsed as Record<string, unknown>).posts;
 if (!Array.isArray(posts)) fail("posts must be a list");
+if (posts.length === 0) fail("the hand-in list is empty; nothing to mirror");
 if (posts.length > 4) fail(`the hand-in list caps at four posts, found ${posts.length}`);
 
 const seen = new Set<string>();
