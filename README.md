@@ -1,8 +1,8 @@
 # Outpost Lanyard Sky
 
-![make.fun $100 bounty](https://img.shields.io/badge/make.fun-%24100%20bounty-7c3aed)
-![license MIT](https://img.shields.io/badge/license-MIT-green)
-![node 22+](https://img.shields.io/badge/node-22%2B-339933)
+[![make.fun · boost-x-daily-20261227-2000](https://make.fun/badge/boost-x-daily-20261227-2000.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261227-2000/akbar9696/boost-x-daily-20261227-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261227-2000/akbar9696/boost-x-daily-20261227-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261227-2000)
 
 Entry for the make.fun bounty
 [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261227-2000)
