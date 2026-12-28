@@ -1,6 +1,7 @@
 // Outpost Lanyard Sky: validates the hand-in list, then mirrors it to /output.
 // The house scores the X posts themselves; this program only has to be a
-// deterministic, honest courier for POSTS.json.
+// deterministic, honest courier for POSTS.json. Revised once the four
+// quote posts were live, so the list it mirrors is the real hand-in.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,7 +19,7 @@ if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) {
 }
 const posts = (parsed as Record<string, unknown>).posts;
 if (!Array.isArray(posts)) fail("posts must be a list");
-if (posts.length > 4) fail(`at most 4 posts, found ${posts.length}`);
+if (posts.length > 4) fail(`the hand-in list caps at four posts, found ${posts.length}`);
 
 const seen = new Set<string>();
 const pattern = /^https:\/\/(?:www\.|mobile\.)?(?:x\.com|twitter\.com)\/([A-Za-z0-9_]{1,15})\/status\/(\d+)\/?$/;
